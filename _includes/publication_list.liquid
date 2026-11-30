@@ -1,0 +1,27 @@
+{% assign author_name = site.first_name | append: ' ' | append: site.last_name %}
+<ol class="publication-list">
+  {% for paper in include.papers %}
+    <li id="{{ paper.id | escape }}" class="publication-entry">
+      <div class="publication-meta">
+        <span class="publication-venue">{{ paper.venue | escape }} {{ paper.year }}</span>
+        {% for category in paper.categories %}
+          <span class="publication-category">{{ category | escape }}</span>
+        {% endfor %}
+      </div>
+      <h3 class="publication-title">
+        <a href="{{ paper.paper_url | escape }}" target="_blank" rel="noopener noreferrer">{{ paper.title | escape }}</a>
+      </h3>
+      <p class="publication-authors">
+        {% for author in paper.authors %}
+          {% if author == author_name %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}
+        {% endfor %}
+      </p>
+      <div class="publication-links">
+        <a href="{{ paper.paper_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Read {{ paper.title | escape }}">Paper</a>
+        {% if paper.code_url %}
+          <a href="{{ paper.code_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Code for {{ paper.title | escape }}">Code</a>
+        {% endif %}
+      </div>
+    </li>
+  {% endfor %}
+</ol>

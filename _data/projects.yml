@@ -1,0 +1,77 @@
+- title: "STONE: Syntax-preserving Code Watermarking"
+  category: Research
+  period: Sep 2024 – Feb 2025
+  affiliation: Yonsei University
+  description: >
+    Watermarking generated code can introduce syntax or execution errors.
+    STONE preserves grammatically important tokens and embeds watermarks in non-syntax tokens to identify LLM-generated code.
+  tags: [AI Safety, Code Generation, Watermarking]
+  publication_id: stone
+
+- title: "K-ToPiC: Korean Dialect Toxicity Polishing"
+  category: Research
+  period: Apr – May 2025
+  affiliation: Yonsei University
+  description: >
+    Toxicity detection needs to account for regional language variation.
+    This project builds a Gyeongsang-dialect dataset, detects offensive spans with curriculum learning, and uses those spans to mitigate toxic language.
+  tags: [Korean NLP, Toxicity Detection, Curriculum Learning]
+  publication_id: k-topic
+
+- title: "TCProF: Time-Complexity Prediction"
+  category: Research
+  period: Mar – Oct 2024
+  affiliation: Yonsei University
+  description: >
+    Labeled examples for code complexity prediction are limited.
+    TCProF combines symbolic analysis, co-training, and code augmentation in a semi-supervised framework for low-resource prediction.
+  tags: [Code Analysis, Semi-supervised Learning]
+  publication_id: tcprof
+
+- title: "CodeComplex: A Time-Complexity Dataset"
+  category: Research
+  period: Aug 2023 – Jul 2024
+  affiliation: Yonsei University
+  description: >
+    A bilingual dataset of 9,800 Java and Python programs with seven time-complexity classes.
+    The project defines annotation rules and benchmarks language models on algorithmic complexity prediction.
+  tags: [Datasets, Code Analysis, LLM Evaluation]
+  publication_id: codecomplex
+
+- title: "SharedCon: Implicit Hate Speech Detection"
+  category: Research
+  period: Aug 2023 – Mar 2024
+  affiliation: Yonsei University
+  description: >
+    Implicit hate speech is difficult to detect without explicit offensive language.
+    SharedCon uses clustering-based contrastive learning to capture shared semantics without human-written implications and improve cross-dataset generalization.
+  tags: [NLP, Contrastive Learning, Hate Speech Detection]
+  publication_id: sharedcon
+
+- title: Personalized News Recommendation
+  category: Applied
+  period: Jan – Mar 2023
+  affiliation: Alookso, Inc.
+  description: >
+    A personalized recommendation algorithm built from user behavior logs.
+    Matrix factorization predicts ratings for unseen content, with iterative A/B testing and log analysis guiding improvements.
+  tags: [Recommender Systems, Python, SQL]
+
+- title: "My Map: Personalized User Map"
+  category: Applied
+  period: Mar – Jun 2022
+  affiliation: Alookso, Inc.
+  description: >
+    A visualization of similarities between users based on voting and interaction data.
+    UMAP projects user vectors onto a 3D sphere, which is centered on each user and converted into a personalized 2D map.
+  tags: [Data Visualization, UMAP, Python]
+
+- title: "SmileSpeech: Explainable Hate Speech Chatbot"
+  category: Applied
+  period: Jun 2019 – Jul 2020
+  affiliation: Sangmyung University
+  description: >
+    A Telegram chatbot for hate speech detection using a Hierarchical Attention Network.
+    Attention weights highlight offensive words and sentences so users can inspect the model's predictions.
+  tags: [Explainable AI, NLP, Telegram]
+  code_url: https://github.com/smile-speech

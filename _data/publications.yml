@@ -1,0 +1,47 @@
+- id: stone
+  title: "Marking Code Without Breaking It: Code Watermarking for Detecting LLM-Generated Code"
+  authors: [Jungin Kim, Shinwoo Park, Yo-Sub Han]
+  venue: Findings of EACL
+  year: 2026
+  categories: [Watermarking, Code]
+  paper_url: https://aclanthology.org/2026.findings-eacl.207/
+  code_url: https://github.com/inistory/STONE-watermarking
+  selected: true
+
+- id: k-topic
+  title: "K-ToPiC: Korean Dialect Toxicity Polishing with Curriculum Learning-based Span Detection"
+  authors: [Jungin Kim, Soohan Lim, Hyeseon Ahn, Sang-Min Choi, Yo-Sub Han]
+  venue: KCC
+  year: 2025
+  categories: [Hatespeech]
+  paper_url: https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318251
+  code_url: https://github.com/inistory/gyeongsang-do-hate-speech-dataset
+  selected: true
+
+- id: codecomplex
+  title: "CodeComplex: Dataset for Worst-Case Time Complexity Prediction"
+  authors: [SeungYeop Baik, Joonghyuk Hahn, Jungin Kim, Aditi, Mingi Jeon, Yo-Sub Han, Sang-Ki Ko]
+  venue: Findings of EMNLP
+  year: 2025
+  categories: [Code]
+  paper_url: https://aclanthology.org/2025.findings-emnlp.1069/
+  code_url: https://github.com/sybaik1/CodeComplex
+
+- id: tcprof
+  title: "TCProF: Time-Complexity Prediction SSL Framework"
+  authors: [Joonghyuk Hahn, Hyeseon Ahn, Jungin Kim, Soohan Lim, Yo-Sub Han]
+  venue: NAACL
+  year: 2025
+  categories: [Code]
+  paper_url: https://aclanthology.org/2025.naacl-long.482/
+  code_url: https://github.com/peer0/few-shot-tc
+
+- id: sharedcon
+  title: "SharedCon: Implicit Hate Speech Detection using Shared Semantics"
+  authors: [Hyeseon Ahn, Youngwook Kim, Jungin Kim, Yo-Sub Han]
+  venue: Findings of ACL
+  year: 2024
+  categories: [Hatespeech]
+  paper_url: https://aclanthology.org/2024.findings-acl.622/
+  code_url: https://github.com/hsannn/sharedcon
+  selected: true

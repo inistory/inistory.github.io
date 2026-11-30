@@ -1,16 +1,32 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 #subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
 profile:
-  align: right
+  align: left
   image: jungin.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Master Student @<a href="https://toc.yonsei.ac.kr/" target="_blank">ToC Lab</a></p>
-    <p>Seoul, South Korea</p>
+    <p class="profile-affiliation"><a href="https://etri.re.kr/eng/sub6/sub6_0101.etri?departCode=187" target="_blank" rel="noopener noreferrer">Korea AI Safety Institute, ETRI</a></p>
+  links:
+    - label: jungin3486@gmail.com
+      url: mailto:jungin3486@gmail.com
+    - label: Google Scholar
+      url: https://scholar.google.com/citations?user=jLI2V78AAAAJ&hl=ko&oi=ao
+    - label: GitHub
+      url: https://github.com/inistory
+    - label: LinkedIn
+      url: https://www.linkedin.com/in/inistory/
+    - label: CV
+      url: /assets/pdf/JunginKim_CV_AI.pdf
+      download: Jungin_Kim_CV.pdf
+    - label: Portfolio
+      url: /assets/pdf/JunginKim_Portfolio_AI.pdf
+      download: Jungin_Kim_Portfolio.pdf
+    - label: Blog
+      url: https://inistory.tistory.com/
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
@@ -26,41 +42,32 @@ social: false # includes social icons at the bottom of the page
 #   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a master’s student in Computer Science at Yonsei University with 4 years of experience in natural language processing research and 1 year of industry experience in data analysis and machine learning.
+## About
 
-My work focuses on analyzing large-scale data and building practical systems, including watermarking methods for identifying LLM-generated code, implicit hate speech detection and mitigation, and personalized recommender systems based on user behavior data.
+I am currently with the [Korea AI Safety Institute](https://etri.re.kr/eng/sub6/sub6_0101.etri?departCode=187) at the Electronics and Telecommunications Research Institute (ETRI). My research focuses on AI safety for language models and AI agents.
 
-I am interested in developing data-driven systems that translate research ideas into real-world applications, with an emphasis on reliability, transparency, and measurable impact.
+I completed my M.S. in Computer Science at Yonsei University in 2025, advised by [Prof. Yo-Sub Han](https://toc.yonsei.ac.kr/~emmous/) in the [Theory of Computation Lab](https://toc.yonsei.ac.kr/). Previously, I received my B.S. in Computer Software from Sangmyung University in 2022, working with [Prof. Hyun-chul Kim](https://cosmos.smu.ac.kr/~hkim/) in the [Network Data Science Lab](https://cosmos.smu.ac.kr/).
 
-### Connect
-- jungin3486@gmail.com
-- [Google Scholar](https://scholar.google.com/citations?user=jLI2V78AAAAJ&hl=ko&oi=ao)  
-- [LinkedIn](https://www.linkedin.com/in/inistory/)  
-- [GitHub](https://github.com/inistory)  
-- [Blog](https://inistory.tistory.com/)
+## Research interests
 
-### CV & Portfolio
-- Download CV (PDF): <a href="/assets/pdf/JunginKim_CV_AI.pdf" target="_blank">[ENG]</a> <a href="/assets/pdf/김정인_CV_AI.pdf" target="_blank">[KOR]</a>
-- Download Portfolio (PDF): <a href="/assets/pdf/JunginKim_Portfolio_AI.pdf" target="_blank">[ENG]</a> <a href="/assets/pdf/김정인_포트폴리오_AI.pdf" target="_blank">[KOR]</a>
+- **AI Safety:** Evaluating and improving the safety of language models and AI agents
+- **LLM Watermarking:** Identifying generated content and tracing its provenance
 
-### Publications
-- **Marking Code Without Breaking It: Code Watermarking for Detecting LLM-Generated Code** [<a href="https://arxiv.org/abs/2502.18851" target="_blank">EACL 2026</a>]<br>
-**Jungin Kim**, Shinwoo Park, Yo-Sub Han<br>
-<span style="color: gray; font-style: italic;">Accepted in Findings of EACL 2026</span>
+<div class="section-heading">
+  <h2 id="selected-publications">Selected publications</h2>
+  <a href="{{ '/publications/' | relative_url }}">All publications</a>
+</div>
 
-- **K-ToPiC: Korean Dialect Toxicity Polishing with Curriculum Learning-based Span Detection** [<a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318251&nodeId=NODE12318251&mobileYN=N&medaTypeCode=185005&isPDFSizeAllowed=true&locale=en&foreignIpYn=Y&articleTitle=K-ToPiC%3A+%ED%95%9C%EA%B5%AD%EC%96%B4+%EB%B0%A9%EC%96%B8+%EB%B9%84%EC%86%8D%EC%96%B4+%EC%99%84%ED%99%94+%EB%B0%8F+%EC%BB%A4%EB%A6%AC%ED%81%98%EB%9F%BC+%ED%95%99%EC%8A%B5+%EA%B8%B0%EB%B0%98+%EB%B9%84%EC%86%8D%EC%96%B4+%EA%B5%AC%EA%B0%84+%ED%83%90%EC%A7%80&articleTitleEn=K-ToPiC%3A+Korean+Dialect+Toxicity+Polishing+with+Curriculum+Learning-based+Span+Detection&voisId=VOIS00779540&voisName=%ED%95%9C%EA%B5%AD%EC%A0%95%EB%B3%B4%EA%B3%BC%ED%95%99%ED%9A%8C+2025+%ED%95%9C%EA%B5%AD%EC%BB%B4%ED%93%A8%ED%84%B0%EC%A2%85%ED%95%A9%ED%95%99%EC%88%A0%EB%8C%80%ED%9A%8C+%EB%85%BC%EB%AC%B8%EC%A7%91&voisCnt=852&searchResultKey=%2FlMfWK6MWZi5N74t6Fqz8Yvaf69jY7MDycYvp6SzpBculYLxiZCCXir1ejeCC%2Bl%2F&language=en_US&hasTopBanner=true" target="_blank">KCC 2025</a>]<br>
-**Jungin Kim**, Soohan Lim, Hyeseon Ahn, Sang-Min Choi, Yo-Sub Han<br>
-<span style="color: gray; font-style: italic;">Accepted to KCC 2025</span>
+{% assign featured_publications = site.data.publications | where: 'selected', true %}
+{% include publication_list.liquid papers=featured_publications %}
 
-- **CodeComplex: A Time-Complexity Dataset for Bilingual Source Codes** [<a href="https://arxiv.org/abs/2401.08719v2" target="_blank">EMNLP 2025</a>]<br>
-Seung-Yeop Baik, Joonghyuk Hahn, **Jungin Kim**, Mingi Jeon, Yo-Sub Han, Sang-Ki Ko<br>
-<span style="color: gray; font-style: italic;">Accepted in Findings of EMNLP 2025</span>
+<div class="section-heading">
+  <h2 id="academic-service">Academic service</h2>
+</div>
 
-- **TCProF: Time-Complexity Prediction SSL Framework** [<a href="https://aclanthology.org/2025.naacl-long.482/" target="_blank">NAACL 2025</a>]<br>
-Joonghyuk Hahn, Hyeseon Ahn, **Jungin Kim**, Soohan Lim, Yo-Sub Han<br>
-<span style="color: gray; font-style: italic;">Accepted to NAACL 2025</span>
-
-- **SharedCon: Implicit Hate Speech Detection using Shared Semantics** [<a href="https://aclanthology.org/2024.findings-acl.622/" target="_blank">ACL 2024</a>]<br>
-Hyeseon Ahn, Youngwook Kim, **Jungin Kim**, Yo-Sub Han<br>
-<span style="color: gray; font-style: italic;">Accepted in Findings of ACL 2024</span>
-
+<ul class="background-list service-list">
+  <li>
+    <div><strong>Reviewer (ACL Rolling Review)</strong><span>Association for Computational Linguistics (ACL)</span></div>
+    <span class="background-year">Sep 2023–Present</span>
+  </li>
+</ul>
