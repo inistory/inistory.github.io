@@ -203,6 +203,31 @@ body .navbar .nav-item.active > .nav-link {
   font-size: 0.8125rem;
 }
 
+.news-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.news-list li {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  column-gap: 1.125rem;
+  align-items: baseline;
+  padding: 0.375rem 0;
+}
+
+.news-list time {
+  color: var(--global-text-color-light);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.news-content p {
+  margin: 0;
+}
+
 .about-copy .background-list {
   margin: 0;
   padding: 0;
@@ -379,6 +404,12 @@ body .navbar .nav-item.active > .nav-link {
 }
 
 @media (max-width: 479.98px) {
+  .news-list li {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.125rem;
+    padding: 0.5rem 0;
+  }
+
   .about-sidebar {
     grid-template-columns: 88px minmax(0, 1fr);
     column-gap: 1rem;

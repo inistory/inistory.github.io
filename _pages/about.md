@@ -19,22 +19,21 @@ profile:
       url: https://github.com/inistory
     - label: LinkedIn
       url: https://www.linkedin.com/in/inistory/
+    - label: Blog
+      url: https://inistory.tistory.com/
     - label: CV
       url: /assets/pdf/JunginKim_CV_AI.pdf
       download: Jungin_Kim_CV.pdf
     - label: Portfolio
       url: /assets/pdf/JunginKim_Portfolio_AI.pdf
       download: Jungin_Kim_Portfolio.pdf
-    - label: Blog
-      url: https://inistory.tistory.com/
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 
-# announcements:
-#   enabled: true # includes a list of news items
-#   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-#   limit: 5 # leave blank to include all the news in the `_news` folder
+announcements:
+  enabled: true
+  limit: 5
 
 # latest_posts:
 #   enabled: true
@@ -52,6 +51,10 @@ I completed my M.S. in Computer Science at Yonsei University in 2025, advised by
 
 - **AI Safety:** Evaluating and improving the safety of language models and AI agents
 - **LLM Watermarking:** Identifying generated content and tracing its provenance
+
+{% if page.announcements.enabled %}
+{% include news.liquid limit=page.announcements.limit %}
+{% endif %}
 
 <div class="section-heading">
   <h2 id="selected-publications">Selected publications</h2>
