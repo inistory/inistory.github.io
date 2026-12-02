@@ -1,3 +1,13 @@
+- id: kopas
+  title: "Same Intent, Different Actions: Request Framing as a Safety Variable in LLM Agents"
+  authors: [Jungin Kim]
+  venue: Findings of EACL
+  year: 2027
+  categories: [AI Safety, Agent]
+  paper_url: https://arxiv.org/pdf/2611.40686
+  code_url: https://github.com/inistory/KoPAS
+  selected: true
+
 - id: stone
   title: "Marking Code Without Breaking It: Code Watermarking for Detecting LLM-Generated Code"
   authors: [Jungin Kim, Shinwoo Park, Yo-Sub Han]
@@ -44,4 +54,3 @@
   categories: [Hatespeech]
   paper_url: https://aclanthology.org/2024.findings-acl.622/
   code_url: https://github.com/hsannn/sharedcon
-  selected: true
