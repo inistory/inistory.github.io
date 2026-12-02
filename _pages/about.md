@@ -13,14 +13,16 @@ profile:
   links:
     - label: jungin3486@gmail.com
       url: mailto:jungin3486@gmail.com
+      icon: fa-solid fa-envelope
     - label: Google Scholar
       url: https://scholar.google.com/citations?user=jLI2V78AAAAJ&hl=ko&oi=ao
+      icon: ai ai-google-scholar
     - label: GitHub
       url: https://github.com/inistory
+      icon: fa-brands fa-github
     - label: LinkedIn
       url: https://www.linkedin.com/in/inistory/
-    - label: Blog
-      url: https://inistory.tistory.com/
+      icon: fa-brands fa-linkedin
     - label: CV
       url: /assets/pdf/JunginKim_CV_AI.pdf
       download: Jungin_Kim_CV.pdf
@@ -43,7 +45,7 @@ announcements:
 
 ## About
 
-I am currently with the [Korea AI Safety Institute](https://etri.re.kr/eng/sub6/sub6_0101.etri?departCode=187) at the Electronics and Telecommunications Research Institute (ETRI). My research focuses on AI safety for language models and AI agents.
+I am currently with the [Korea AI Safety Institute](https://etri.re.kr/eng/sub6/sub6_0101.etri?departCode=187) at the Electronics and Telecommunications Research Institute (ETRI). I study when language models and AI agents behave unsafely, and how to evaluate and improve their safety.
 
 I completed my M.S. in Computer Science at Yonsei University in 2025, advised by [Prof. Yo-Sub Han](https://toc.yonsei.ac.kr/~emmous/) in the [Theory of Computation Lab](https://toc.yonsei.ac.kr/). I also interned at the [Statistical Artificial Intelligence Lab](https://sail.kaist.ac.kr/en) at KAIST with [Prof. Jaesik Choi](https://sail.kaist.ac.kr/en/members/jaesik). Previously, I received my B.S. in Computer Software from Sangmyung University in 2022, working with [Prof. Hyun-chul Kim](https://cosmos.smu.ac.kr/~hkim/) in the [Network Data Science Lab](https://cosmos.smu.ac.kr/).
 
