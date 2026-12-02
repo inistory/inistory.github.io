@@ -26,9 +26,7 @@ profile:
     - label: CV
       url: /assets/pdf/JunginKim_CV_AI.pdf
       download: Jungin_Kim_CV.pdf
-    - label: Portfolio
-      url: /assets/pdf/JunginKim_Portfolio_AI.pdf
-      download: Jungin_Kim_Portfolio.pdf
+      icon: ai ai-cv
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page

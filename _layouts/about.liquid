@@ -35,7 +35,12 @@ layout: default
             <div class="profile-social-links">
               {% for link in page.profile.links %}
                 {% if link.icon %}
-                  <a class="profile-icon-link" href="{{ link.url | escape }}" aria-label="{{ link.label | escape }}" title="{{ link.label | escape }}"{% if link.url contains '://' %} target="_blank" rel="noopener noreferrer"{% endif %}>
+                  {% if link.url contains '://' or link.url contains 'mailto:' %}
+                    {% assign profile_link_url = link.url %}
+                  {% else %}
+                    {% assign profile_link_url = link.url | relative_url %}
+                  {% endif %}
+                  <a class="profile-icon-link" href="{{ profile_link_url | escape }}" aria-label="{{ link.label | escape }}" title="{{ link.label | escape }}"{% if link.url contains '://' %} target="_blank" rel="noopener noreferrer"{% endif %}{% if link.download %} download="{{ link.download | escape }}"{% endif %}>
                     <i class="{{ link.icon | escape }}" aria-hidden="true"></i>
                   </a>
                 {% endif %}
