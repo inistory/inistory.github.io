@@ -26,40 +26,40 @@ layout: default
               {{ site.title }}
             {% endif %}
           </h1>
-          {% if page.profile.more_info %}
-            <div class="more-info">{{ page.profile.more_info }}</div>
-          {% endif %}
+          <div class="more-info">
+            {{ page.profile.more_info }}
+            {% if page.profile.links %}
+              <nav class="profile-links" aria-label="Contact and profiles">
+                <div class="profile-social-links">
+                  {% for link in page.profile.links %}
+                    {% if link.icon %}
+                      {% if link.url contains '://' or link.url contains 'mailto:' %}
+                        {% assign profile_link_url = link.url %}
+                      {% else %}
+                        {% assign profile_link_url = link.url | relative_url %}
+                      {% endif %}
+                      <a class="profile-icon-link" href="{{ profile_link_url | escape }}" aria-label="{{ link.label | escape }}" title="{{ link.label | escape }}"{% if link.url contains '://' %} target="_blank" rel="noopener noreferrer"{% endif %}{% if link.download %} download="{{ link.download | escape }}"{% endif %}>
+                        <i class="{{ link.icon | escape }}" aria-hidden="true"></i>
+                      </a>
+                    {% endif %}
+                  {% endfor %}
+                </div>
+                <div class="profile-document-links">
+                  {% for link in page.profile.links %}
+                    {% unless link.icon %}
+                      {% if link.url contains '://' or link.url contains 'mailto:' %}
+                        {% assign profile_link_url = link.url %}
+                      {% else %}
+                        {% assign profile_link_url = link.url | relative_url %}
+                      {% endif %}
+                      <a href="{{ profile_link_url | escape }}"{% if link.url contains '://' %} target="_blank" rel="noopener noreferrer"{% endif %}{% if link.download %} download="{{ link.download | escape }}"{% endif %}>{{ link.label | escape }}</a>
+                    {% endunless %}
+                  {% endfor %}
+                </div>
+              </nav>
+            {% endif %}
+          </div>
         </header>
-        {% if page.profile.links %}
-          <nav class="profile-links" aria-label="Contact and profiles">
-            <div class="profile-social-links">
-              {% for link in page.profile.links %}
-                {% if link.icon %}
-                  {% if link.url contains '://' or link.url contains 'mailto:' %}
-                    {% assign profile_link_url = link.url %}
-                  {% else %}
-                    {% assign profile_link_url = link.url | relative_url %}
-                  {% endif %}
-                  <a class="profile-icon-link" href="{{ profile_link_url | escape }}" aria-label="{{ link.label | escape }}" title="{{ link.label | escape }}"{% if link.url contains '://' %} target="_blank" rel="noopener noreferrer"{% endif %}{% if link.download %} download="{{ link.download | escape }}"{% endif %}>
-                    <i class="{{ link.icon | escape }}" aria-hidden="true"></i>
-                  </a>
-                {% endif %}
-              {% endfor %}
-            </div>
-            <div class="profile-document-links">
-              {% for link in page.profile.links %}
-                {% unless link.icon %}
-                  {% if link.url contains '://' or link.url contains 'mailto:' %}
-                    {% assign profile_link_url = link.url %}
-                  {% else %}
-                    {% assign profile_link_url = link.url | relative_url %}
-                  {% endif %}
-                  <a href="{{ profile_link_url | escape }}"{% if link.url contains '://' %} target="_blank" rel="noopener noreferrer"{% endif %}{% if link.download %} download="{{ link.download | escape }}"{% endif %}>{{ link.label | escape }}</a>
-                {% endunless %}
-              {% endfor %}
-            </div>
-          </nav>
-        {% endif %}
       </aside>
     {% endif %}
 
